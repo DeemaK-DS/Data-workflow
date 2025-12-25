@@ -1,0 +1,14 @@
+{
+  "timestamp_utc": "2025-12-25T19:32:45.565476+00:00",
+  "rows_out": 5,
+  "missing_created_at": 1,
+  "country_match_rate": 1.0,
+  "config": {
+    "root": "C:\\Users\\Deals\\Desktop\\week2-data-work",
+    "raw_orders": "C:\\Users\\Deals\\Desktop\\week2-data-work\\data\\raw\\orders.csv",
+    "raw_users": "C:\\Users\\Deals\\Desktop\\week2-data-work\\data\\raw\\users.csv",
+    "out_users": "C:\\Users\\Deals\\Desktop\\week2-data-work\\data\\processed\\users.parquet",
+    "out_analytics": "C:\\Users\\Deals\\Desktop\\week2-data-work\\data\\processed\\analytics_table.parquet",
+    "run_meta": "C:\\Users\\Deals\\Desktop\\week2-data-work\\data\\processed\\_run_meta.json"
+  }
+}
